@@ -43,25 +43,65 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 24px 90px}
 .wa{position:fixed;right:18px;bottom:18px;background:#128c7e;color:#fff;padding:13px 20px;border-radius:var(--r);font-weight:500;box-shadow:0 8px 24px rgba(16,32,30,.22)}
 @media(prefers-reduced-motion:no-preference){.rv{animation:rv both;animation-timeline:view();animation-range:entry 0% cover 28%}@keyframes rv{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
 @media(max-width:768px){.hero,.ad{grid-template-columns:1fr;gap:28px}.hero{padding-top:20px}.bento{grid-template-columns:1fr;grid-auto-rows:220px}.c1,.c2,.c3{grid-column:auto;grid-row:auto}.c1{grid-row:span 2}.puan{flex-wrap:wrap}.cta{padding:36px 24px}}
+
+html{scroll-behavior:smooth}
+nav{position:sticky;top:0;background:rgba(244,246,245,.88);backdrop-filter:blur(10px);z-index:20;max-width:none;padding:14px max(24px,calc((100vw - 1180px)/2))}
+nav .l{display:flex;gap:26px;align-items:center;font-size:15px;color:var(--mut)}
+nav .l a:hover{color:var(--ac)}
+@media(prefers-reduced-motion:no-preference){
+.hero h1,.hero p,.hero .b{animation:up .8s cubic-bezier(.16,1,.3,1) both}
+.hero p{animation-delay:.12s}.hero .b{animation-delay:.24s}
+.hero .ph{animation:zoom 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.ph img{transition:transform .8s cubic-bezier(.16,1,.3,1)}.ph:hover img{transform:scale(1.05)}
+.t{transition:transform .3s,box-shadow .3s}.t:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,118,110,.14)}
+.mq div{animation:mq 28s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}}
+.mq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 72px;padding:18px 0}
+.mq div{display:flex;gap:56px;width:max-content;font-size:22px;font-weight:500;color:var(--mut);white-space:nowrap}
+.gal{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:14px;margin-bottom:80px}
+.gal .ph{aspect-ratio:3/4}.gal .ph:nth-child(2){aspect-ratio:auto}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:80px}
+.ab .ph{aspect-ratio:4/3}.ab p{color:var(--mut);margin-bottom:14px;max-width:52ch}
+.ab ul{list-style:none;padding:0;margin-top:18px}.ab li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:500}
+.fm{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;display:grid;gap:16px;margin-bottom:80px;max-width:640px}
+.fm label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.fm input,.fm select{font:inherit;padding:13px 14px;border:1px solid #9fb2ae;border-radius:var(--r);background:#fff;color:var(--ink)}
+.fm input:focus,.fm select:focus{outline:2px solid var(--ac);outline-offset:1px}
+.fm button{border:0;cursor:pointer;font:inherit;font-weight:500}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:80px}
+.ct .t{justify-content:flex-start;min-height:0}.ct .t a{color:var(--ac);font-weight:500;margin-top:10px}
+@media(max-width:768px){nav .l a:not(.btn){display:none}.gal,.ab,.ct{grid-template-columns:1fr}.gal .ph,.gal .ph:nth-child(2){aspect-ratio:4/3}}
 </style></head><body>
 <div class="bn">Bu sayfa Evrem &amp; CO Beauty Center için hazırlanmış örnek bir taslaktır. Fotoğraflar örnek stok görsellerdir.</div>
-<nav><b>Evrem &amp; CO Beauty Center</b><a class="btn" href="https://wa.me/905011618630">Randevu al</a></nav>
+<nav><b>Evrem &amp; CO Beauty Center</b><div class="l"><a href="#hizmet">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a><a class="btn" href="#randevu">Randevu al</a></div></nav>
 <section class="hero"><div><h1>Kendinize ayırdığınız zaman, doğru ellerde.</h1>
 <p>Evrem &amp; CO Beauty Center, Pendik'te lazer epilasyon ve daha fazlası için randevu kabul ediyor.</p>
-<div class="b"><a class="btn" href="https://wa.me/905011618630">WhatsApp ile randevu</a><a class="btn o" href="#hizmet">Hizmetler</a></div></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1717160675158-fdd75b8595cf?auto=format&fit=crop&w=900&q=70" alt="Cilt bakımı uygulaması" loading="eager"></div></section>
-<div class="w"><div class="puan rv"><div><strong>5,0</strong>Google puanı</div><div><strong>172</strong>Google yorumu</div><div><strong>Pendik</strong>Süreyyapaşa Cd. No:18-A, Pendik</div></div>
+<div class="b"><a class="btn" href="#randevu">Randevu oluştur</a><a class="btn o" href="#hizmet">Hizmetleri gör</a></div></div>
+<div class="ph"><img src="https://images.unsplash.com/photo-1717160675158-fdd75b8595cf?auto=format&fit=crop&w=900&q=70" alt="Cilt bakımı uygulaması"></div></section>
+<div class="mq"><div><span>Lazer epilasyon</span><span>Cilt bakımı</span><span>Protez tırnak</span><span>Randevu</span><span>Pendik</span><span>Lazer epilasyon</span><span>Cilt bakımı</span><span>Protez tırnak</span><span>Randevu</span><span>Pendik</span><span>Lazer epilasyon</span><span>Cilt bakımı</span><span>Protez tırnak</span><span>Randevu</span><span>Pendik</span><span>Lazer epilasyon</span><span>Cilt bakımı</span><span>Protez tırnak</span><span>Randevu</span><span>Pendik</span></div></div>
+<div class="w"><div class="puan rv"><div><strong data-n="5,0">5,0</strong>Google puanı</div><div><strong>172</strong>Google yorumu</div><div><strong>Pendik</strong>Süreyyapaşa Cd. No:18-A, Pendik</div></div>
 <h2 id="hizmet" class="rv">Hizmetler</h2>
 <div class="bento rv"><div class="ph c1"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&w=900&q=70" alt="Güzellik salonu" loading="lazy"></div>
 <div class="t a c2"><h3>Lazer epilasyon</h3><p>Size uygun işlem için önce kısa bir danışma.</p></div>
 <div class="ph c3"><img src="https://images.unsplash.com/photo-1731514967573-09e41afb2394?auto=format&fit=crop&w=700&q=70" alt="Cilt bakımı maskesi" loading="lazy"></div>
 <div class="t c2"><h3>Cilt bakımı</h3><p>Randevu saatini WhatsApp'tan seçin.</p></div>
 <div class="t c3"><h3>Protez tırnak</h3><p>Fiyat ve süre bilgisi için mesaj atın.</p></div></div>
-<div class="ad rv"><h2>Randevu üç adımda</h2><ol><li><b>Mesaj atın</b><span>WhatsApp'tan hizmeti ve uygun günü yazın.</span></li><li><b>Saatinizi onaylayın</b><span>Size uygun saat birlikte netleşir.</span></li><li><b>Merkeze gelin</b><span>Süreyyapaşa Cd. No:18-A, Pendik</span></li></ol></div>
-<div class="faq rv"><h2>Sık sorulanlar</h2>
-<details><summary>Randevu almak zorunlu mu?</summary><p>Yoğunluk için önceden randevu önerilir. WhatsApp'tan yazmanız yeterli.</p></details>
+<div class="gal rv"><div class="ph"><img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&w=600&q=70" alt="Bakım ortamı" loading="lazy"></div><div class="ph"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&w=1000&q=70" alt="Uygulama" loading="lazy"></div><div class="ph"><img src="https://images.unsplash.com/photo-1731514967573-09e41afb2394?auto=format&fit=crop&w=600&q=70" alt="Cilt bakımı" loading="lazy"></div></div>
+<section class="ab rv" id="hakkimizda"><div class="ph"><img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&w=900&q=70" alt="Merkez" loading="lazy"></div><div><h2>Size özel, acelesiz bir bakım</h2><p>Evrem &amp; CO Beauty Center, Pendik'te hizmet veren bir güzellik merkezi. Her işlemden önce ihtiyacınızı dinler, size uygun olanı birlikte seçeriz.</p><ul><li>Önceden randevu, bekleme yok</li><li>İşlem öncesi kısa danışma</li><li>WhatsApp'tan hızlı iletişim</li></ul></div></section>
+<div class="ad rv"><h2>Randevu üç adımda</h2><ol><li><b>Formu doldurun</b><span>Hizmeti ve uygun günü seçin.</span></li><li><b>Saatinizi onaylayın</b><span>Size WhatsApp'tan dönüş yapılır.</span></li><li><b>Merkeze gelin</b><span>Süreyyapaşa Cd. No:18-A, Pendik</span></li></ol></div>
+<form class="fm rv" id="randevu" onsubmit="return go(event)"><h2 style="margin:0">Randevu talebi</h2>
+<label>Adınız<input id="ad" required autocomplete="name"></label>
+<label>Hizmet<select id="hz"><option>Lazer epilasyon</option><option>Cilt bakımı</option><option>Protez tırnak</option><option>Diğer</option></select></label>
+<label>Tercih ettiğiniz gün<input id="gn" placeholder="Örn. cumartesi öğleden sonra"></label>
+<button class="btn" type="submit">WhatsApp'ta gönder</button></form>
+<div class="faq rv" id="sss"><h2>Sık sorulanlar</h2>
+<details><summary>Randevu almak zorunlu mu?</summary><p>Yoğunluk için önceden randevu önerilir. Formu doldurmanız ya da WhatsApp'tan yazmanız yeterli.</p></details>
 <details><summary>Fiyatları nereden öğrenebilirim?</summary><p>Hizmete göre değiştiği için mesaj atarak güncel bilgi alabilirsiniz.</p></details>
+<details><summary>İlk gelişte ne yapılır?</summary><p>Kısa bir danışma ile ihtiyacınız belirlenir, ardından size uygun işlem planlanır.</p></details>
 <details><summary>Merkez nerede?</summary><p>Süreyyapaşa Cd. No:18-A, Pendik</p></details></div>
-<div class="cta rv"><h2>Randevunuzu bugün planlayın</h2><a class="btn" href="https://wa.me/905011618630">WhatsApp'tan yazın</a></div></div>
+<div class="ct rv" id="iletisim"><div class="t"><h3>Adres</h3><p>Süreyyapaşa Cd. No:18-A, Pendik</p><a href="https://www.google.com/maps/search/Evrem+%26+CO+Beauty+Center+Pendik">Haritada aç</a></div><div class="t"><h3>WhatsApp</h3><p>Sorularınız için yazın.</p><a href="https://wa.me/905011618630">Mesaj gönder</a></div></div>
+<div class="cta rv"><h2>Randevunuzu bugün planlayın</h2><a class="btn" href="#randevu">Randevu al</a></div></div>
 <footer>Örnek taslak sayfa. Bilgiler Google'daki işletme kaydından alınmıştır.</footer>
-<a class="wa" href="https://wa.me/905011618630">WhatsApp</a></body></html>
+<a class="wa" href="https://wa.me/905011618630">WhatsApp</a>
+<script>function go(e){e.preventDefault();var t="Merhaba, "+document.getElementById('hz').value+" için randevu almak istiyorum. Adım: "+document.getElementById('ad').value+". Tercih: "+document.getElementById('gn').value;location.href="https://wa.me/905011618630?text="+encodeURIComponent(t);return false}</script></body></html>
