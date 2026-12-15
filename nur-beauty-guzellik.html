@@ -1,107 +1,122 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nur Beauty Güzellik Merkezi | Pendik</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Nur Beauty Güzellik Merkezi | Pendik</title><meta name="description" content="Nur Beauty Güzellik Merkezi için örnek web sitesi taslağı">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6f5;--ink:#10201e;--mut:#4b5b58;--ac:#0f766e;--line:#d9e2df;--r:14px}
-*{box-sizing:border-box;margin:0}
-body{font-family:'Outfit',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.bn{background:var(--ink);color:#e8efed;font-size:13px;padding:8px 16px;text-align:center}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:0 auto;padding:18px 24px}
-nav b{font-weight:600;font-size:18px}
-.btn{display:inline-block;background:var(--ac);color:#fff;padding:13px 24px;border-radius:var(--r);font-weight:500;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
-.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.w{max-width:1180px;margin:0 auto;padding:0 24px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:40px 24px 72px;max-width:1180px;margin:0 auto}
-h1{font-size:clamp(34px,5vw,58px);line-height:1.06;letter-spacing:-.03em;font-weight:600}
-.hero p{color:var(--mut);margin:18px 0 28px;max-width:46ch}
-.hero .b{display:flex;gap:12px;flex-wrap:wrap}
-.ph{border-radius:var(--r);overflow:hidden;background:#cfdad7}
-.ph img{width:100%;height:100%;object-fit:cover;display:block}
-.hero .ph{aspect-ratio:4/5;transform:translateY(0)}
-.puan{display:flex;gap:28px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:64px}
-.puan div{font-size:14px;color:var(--mut)}.puan strong{display:block;font-size:28px;color:var(--ink);font-weight:600}
-h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;line-height:1.15;margin-bottom:28px;font-weight:600}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:210px;gap:14px;margin-bottom:80px}
-.bento>*{border-radius:var(--r);overflow:hidden}
-.c1{grid-column:span 3;grid-row:span 2}.c2{grid-column:span 3}.c3{grid-column:span 3}
-.t{background:#fff;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
-.t h3{font-size:22px;font-weight:600}.t p{color:var(--mut);font-size:15px;margin-top:6px}
-.t.a{background:var(--ac);color:#fff;border:0}.t.a p{color:#d6efec}
-.ad{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;margin-bottom:80px}
-.ad ol{list-style:none;padding:0}
-.ad li{padding:20px 0;border-bottom:1px solid var(--line)}.ad li:last-child{border:0}
-.ad li b{display:block;font-size:19px;font-weight:600}.ad li span{color:var(--mut)}
-.faq{max-width:760px;margin-bottom:80px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:500;font-size:18px}
-details p{color:var(--mut);margin-top:8px}
-.cta{background:var(--ink);color:#fff;border-radius:var(--r);padding:56px 40px;margin-bottom:56px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.cta h2{margin:0;max-width:20ch}.cta .btn{background:#fff;color:var(--ink)}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:0 24px 90px}
-.wa{position:fixed;right:18px;bottom:18px;background:#128c7e;color:#fff;padding:13px 20px;border-radius:var(--r);font-weight:500;box-shadow:0 8px 24px rgba(16,32,30,.22)}
-@media(prefers-reduced-motion:no-preference){.rv{animation:rv both;animation-timeline:view();animation-range:entry 0% cover 28%}@keyframes rv{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
-@media(max-width:768px){.hero,.ad{grid-template-columns:1fr;gap:28px}.hero{padding-top:20px}.bento{grid-template-columns:1fr;grid-auto-rows:220px}.c1,.c2,.c3{grid-column:auto;grid-row:auto}.c1{grid-row:span 2}.puan{flex-wrap:wrap}.cta{padding:36px 24px}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}.c{display:inline-block}
+.pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;animation:pre 1.1s cubic-bezier(.76,0,.24,1) 1.1s forwards}
+.pre span{animation:prt 1s ease both}
+@keyframes pre{to{transform:translateY(-100%);visibility:hidden}}@keyframes prt{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.mag{will-change:transform}
+details{padding:18px 0}summary{cursor:pointer;font-weight:600;font-size:clamp(18px,2vw,24px)}details p{margin-top:10px;max-width:60ch}
+.fm{display:grid;gap:16px;max-width:640px}.fm label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.fm input,.fm select{font:inherit;padding:15px 16px;border-radius:12px;border:1px solid}
+.fm input:focus,.fm select:focus{outline:2px solid var(--ac);outline-offset:2px}
+.fm button{border:0;cursor:pointer;font:inherit;font-weight:700}
+.bn{font-size:13px;padding:8px 16px;text-align:center;position:relative;z-index:50}
+@media(prefers-reduced-motion:reduce){.pre{display:none}}
 
-html{scroll-behavior:smooth}
-nav{position:sticky;top:0;background:rgba(244,246,245,.88);backdrop-filter:blur(10px);z-index:20;max-width:none;padding:14px max(24px,calc((100vw - 1180px)/2))}
-nav .l{display:flex;gap:26px;align-items:center;font-size:15px;color:var(--mut)}
-nav .l a:hover{color:var(--ac)}
-@media(prefers-reduced-motion:no-preference){
-.hero h1,.hero p,.hero .b{animation:up .8s cubic-bezier(.16,1,.3,1) both}
-.hero p{animation-delay:.12s}.hero .b{animation-delay:.24s}
-.hero .ph{animation:zoom 1.2s cubic-bezier(.16,1,.3,1) both}
-@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes zoom{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
-.ph img{transition:transform .8s cubic-bezier(.16,1,.3,1)}.ph:hover img{transform:scale(1.05)}
-.t{transition:transform .3s,box-shadow .3s}.t:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,118,110,.14)}
-.mq div{animation:mq 28s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}}
-.mq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 72px;padding:18px 0}
-.mq div{display:flex;gap:56px;width:max-content;font-size:22px;font-weight:500;color:var(--mut);white-space:nowrap}
-.gal{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:14px;margin-bottom:80px}
-.gal .ph{aspect-ratio:3/4}.gal .ph:nth-child(2){aspect-ratio:auto}
-.ab{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:80px}
-.ab .ph{aspect-ratio:4/3}.ab p{color:var(--mut);margin-bottom:14px;max-width:52ch}
-.ab ul{list-style:none;padding:0;margin-top:18px}.ab li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:500}
-.fm{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;display:grid;gap:16px;margin-bottom:80px;max-width:640px}
-.fm label{display:grid;gap:6px;font-size:14px;font-weight:500}
-.fm input,.fm select{font:inherit;padding:13px 14px;border:1px solid #9fb2ae;border-radius:var(--r);background:#fff;color:var(--ink)}
-.fm input:focus,.fm select:focus{outline:2px solid var(--ac);outline-offset:1px}
-.fm button{border:0;cursor:pointer;font:inherit;font-weight:500}
-.ct{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:80px}
-.ct .t{justify-content:flex-start;min-height:0}.ct .t a{color:var(--ac);font-weight:500;margin-top:10px}
-@media(max-width:768px){nav .l a:not(.btn){display:none}.gal,.ab,.ct{grid-template-columns:1fr}.gal .ph,.gal .ph:nth-child(2){aspect-ratio:4/3}}
-</style></head><body>
+:root{--bg:#edf0ec;--ink:#0d1b19;--ac:#0f766e;--mut:#4a5a57;--ln:#c9d4d0}
+body{font-family:'Syne',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.pre{background:var(--ink);color:#e9f1ee;font-size:clamp(28px,5vw,54px);font-weight:700}
+.bn{background:var(--ac);color:#fff}
+nav{position:fixed;top:36px;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,4vw,56px);mix-blend-mode:normal}
+nav b{font-weight:700;font-size:18px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:15px 28px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.l{background:var(--bg);color:var(--ink)}
+.hero{min-height:100dvh;display:grid;grid-template-columns:1.25fr .75fr;gap:3vw;align-items:end;padding:120px clamp(18px,4vw,56px) 56px}
+.hero h1{font-size:clamp(54px,10.5vw,176px);line-height:.92;letter-spacing:-.045em;font-weight:800;margin-bottom:28px}
+.hero p{max-width:40ch;color:var(--mut);font-family:'Outfit',sans-serif;font-size:19px;margin-bottom:28px}
+.hm{overflow:hidden;border-radius:300px 300px 18px 18px;aspect-ratio:3/4;background:#cdd8d4}
+.hm img{width:100%;height:100%;object-fit:cover}
+.mq{overflow:hidden;padding:26px 0;border-block:1px solid var(--ln);background:var(--bg)}
+.mq div{display:flex;gap:40px;align-items:center;width:max-content;font-size:clamp(34px,6vw,84px);font-weight:800;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px var(--ink);animation:mq 30s linear infinite}
+.mq i{width:14px;height:14px;border-radius:50%;background:var(--ac);flex:none}
+@keyframes mq{to{transform:translateX(-33.33%)}}
+.xp{position:relative;height:130vh;margin:12vh 0}
+.xi{position:sticky;top:0;height:100dvh;overflow:hidden;clip-path:inset(14% 26% round 18px)}
+.xi img{width:100%;height:120%;object-fit:cover}
+.xt{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;padding:24px;background:linear-gradient(0deg,rgba(13,27,25,.55),rgba(13,27,25,.1))}
+.xt h2{font-size:clamp(40px,7.5vw,120px);line-height:.95;letter-spacing:-.04em;font-weight:800;max-width:14ch}
+.hz{overflow:hidden;background:var(--bg)}
+.hzh{padding:8vh clamp(18px,4vw,56px) 0;font-size:clamp(38px,6vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.ht{display:flex;gap:3vw;padding:5vh clamp(18px,4vw,56px) 10vh;width:max-content}
+.pn{width:min(78vw,980px);display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:end;flex:none}
+.pi{aspect-ratio:4/5;border-radius:18px;overflow:hidden}.pi img{width:100%;height:100%;object-fit:cover}
+.pt h3{font-size:clamp(30px,3.6vw,56px);line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:14px}
+.pt p{font-family:'Outfit',sans-serif;color:var(--mut);margin-bottom:22px;font-size:18px}
+.st{padding:14vh clamp(18px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.st h2{font-size:clamp(38px,5.5vw,84px);line-height:1;letter-spacing:-.04em;font-weight:800}
+.stl{list-style:none;padding:0;font-family:'Outfit',sans-serif}
+.stl li{padding:28px 0;border-top:1px solid var(--ln);display:grid;gap:4px}.stl li:last-child{border-bottom:1px solid var(--ln)}
+.stl b{font-family:'Syne';font-size:26px;font-weight:700}.stl span{color:var(--mut);font-size:18px}
+.rt{padding:8vh clamp(18px,4vw,56px);display:flex;gap:6vw;flex-wrap:wrap;align-items:flex-end}
+.rt div{font-family:'Outfit',sans-serif;color:var(--mut);font-size:18px}.rt strong{display:block;font-family:'Syne';font-size:clamp(64px,11vw,170px);line-height:.9;letter-spacing:-.05em;color:var(--ink);font-weight:800}
+.bk{background:var(--ink);color:#e9f1ee;padding:14vh clamp(18px,4vw,56px);--ac:#5eead4;border-radius:28px 28px 0 0}
+.bk h2{font-size:clamp(40px,7vw,110px);line-height:.95;letter-spacing:-.04em;font-weight:800;margin-bottom:5vh;max-width:14ch}
+.bk .fm input,.bk .fm select{background:#16302d;color:#fff;border-color:#3b5a56}
+.bk .fm input::placeholder{color:#a8bdb9}
+.bk .fm button{background:var(--bg);color:var(--ink);padding:16px 28px;border-radius:999px}
+.fq{padding:12vh clamp(18px,4vw,56px);max-width:980px;font-family:'Outfit',sans-serif}
+.fq h2{font-family:'Syne';font-size:clamp(34px,4.5vw,64px);letter-spacing:-.04em;font-weight:800;margin-bottom:24px}
+.fq details{border-top:1px solid var(--ln)}.fq details:last-child{border-bottom:1px solid var(--ln)}.fq p{color:var(--mut)}
+footer{background:var(--ink);color:#e9f1ee;padding:0 clamp(18px,4vw,56px) 90px;overflow:hidden;font-family:'Outfit',sans-serif}
+footer .big{font-family:'Syne';font-weight:800;font-size:clamp(48px,13vw,220px);letter-spacing:-.05em;line-height:.9;white-space:nowrap;margin:6vh 0 4vh}
+footer a{text-decoration:underline;text-underline-offset:4px}footer small{display:block;margin-top:16px;color:#8fa6a2}
+.wab{position:fixed;right:18px;bottom:18px;z-index:40;background:#128c7e;color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;font-family:'Outfit',sans-serif}
+@media(max-width:820px){.hero{grid-template-columns:1fr;align-items:start}.hm{order:-1;aspect-ratio:4/5;max-height:46vh;width:70%}.xi{clip-path:inset(10% 6% round 18px)}.ht{flex-direction:column;width:auto}.pn{width:100%;grid-template-columns:1fr}.st{grid-template-columns:1fr}.xp{height:110vh}}
+</style><script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script></head><body>
+<div class="pre"><span>Nur Beauty</span></div>
 <div class="bn">Bu sayfa Nur Beauty Güzellik Merkezi için hazırlanmış örnek bir taslaktır. Fotoğraflar örnek stok görsellerdir.</div>
-<nav><b>Nur Beauty Güzellik Merkezi</b><div class="l"><a href="#hizmet">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a><a class="btn" href="#randevu">Randevu al</a></div></nav>
-<section class="hero"><div><h1>Kendinize ayırdığınız zaman, doğru ellerde.</h1>
-<p>Nur Beauty Güzellik Merkezi, Pendik'te cilt bakımı ve daha fazlası için randevu kabul ediyor.</p>
-<div class="b"><a class="btn" href="#randevu">Randevu oluştur</a><a class="btn o" href="#hizmet">Hizmetleri gör</a></div></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1717160675158-fdd75b8595cf?auto=format&fit=crop&w=900&q=70" alt="Cilt bakımı uygulaması"></div></section>
-<div class="mq"><div><span>Cilt bakımı</span><span>Güzellik hizmetleri</span><span>Randevu ve danışma</span><span>Randevu</span><span>Pendik</span><span>Cilt bakımı</span><span>Güzellik hizmetleri</span><span>Randevu ve danışma</span><span>Randevu</span><span>Pendik</span><span>Cilt bakımı</span><span>Güzellik hizmetleri</span><span>Randevu ve danışma</span><span>Randevu</span><span>Pendik</span><span>Cilt bakımı</span><span>Güzellik hizmetleri</span><span>Randevu ve danışma</span><span>Randevu</span><span>Pendik</span></div></div>
-<div class="w"><div class="puan rv"><div><strong data-n="4,7">4,7</strong>Google puanı</div><div><strong>90</strong>Google yorumu</div><div><strong>Pendik</strong>23 Nisan Cd. No:33 İç Kapı No:1, Pendik</div></div>
-<h2 id="hizmet" class="rv">Hizmetler</h2>
-<div class="bento rv"><div class="ph c1"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&w=900&q=70" alt="Güzellik salonu" loading="lazy"></div>
-<div class="t a c2"><h3>Cilt bakımı</h3><p>Size uygun işlem için önce kısa bir danışma.</p></div>
-<div class="ph c3"><img src="https://images.unsplash.com/photo-1731514967573-09e41afb2394?auto=format&fit=crop&w=700&q=70" alt="Cilt bakımı maskesi" loading="lazy"></div>
-<div class="t c2"><h3>Güzellik hizmetleri</h3><p>Randevu saatini WhatsApp'tan seçin.</p></div>
-<div class="t c3"><h3>Randevu ve danışma</h3><p>Fiyat ve süre bilgisi için mesaj atın.</p></div></div>
-<div class="gal rv"><div class="ph"><img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&w=600&q=70" alt="Bakım ortamı" loading="lazy"></div><div class="ph"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&w=1000&q=70" alt="Uygulama" loading="lazy"></div><div class="ph"><img src="https://images.unsplash.com/photo-1731514967573-09e41afb2394?auto=format&fit=crop&w=600&q=70" alt="Cilt bakımı" loading="lazy"></div></div>
-<section class="ab rv" id="hakkimizda"><div class="ph"><img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&w=900&q=70" alt="Merkez" loading="lazy"></div><div><h2>Size özel, acelesiz bir bakım</h2><p>Nur Beauty Güzellik Merkezi, Pendik'te hizmet veren bir güzellik merkezi. Her işlemden önce ihtiyacınızı dinler, size uygun olanı birlikte seçeriz.</p><ul><li>Önceden randevu, bekleme yok</li><li>İşlem öncesi kısa danışma</li><li>WhatsApp'tan hızlı iletişim</li></ul></div></section>
-<div class="ad rv"><h2>Randevu üç adımda</h2><ol><li><b>Formu doldurun</b><span>Hizmeti ve uygun günü seçin.</span></li><li><b>Saatinizi onaylayın</b><span>Size WhatsApp'tan dönüş yapılır.</span></li><li><b>Merkeze gelin</b><span>23 Nisan Cd. No:33 İç Kapı No:1, Pendik</span></li></ol></div>
-<form class="fm rv" id="randevu" onsubmit="return go(event)"><h2 style="margin:0">Randevu talebi</h2>
-<label>Adınız<input id="ad" required autocomplete="name"></label>
-<label>Hizmet<select id="hz"><option>Cilt bakımı</option><option>Güzellik hizmetleri</option><option>Randevu ve danışma</option><option>Diğer</option></select></label>
-<label>Tercih ettiğiniz gün<input id="gn" placeholder="Örn. cumartesi öğleden sonra"></label>
-<button class="btn" type="submit">WhatsApp'ta gönder</button></form>
-<div class="faq rv" id="sss"><h2>Sık sorulanlar</h2>
+<nav><b>Nur Beauty</b><a class="mag btn" href="#randevu">Randevu al</a></nav>
+<header class="hero"><div><h1 data-split>Kendine zaman ayır.</h1><p class="fade">Nur Beauty Güzellik Merkezi, Pendik'te cilt bakımı ve daha fazlası için randevu kabul ediyor.</p><a class="mag btn fade" href="#randevu">Randevu oluştur</a></div>
+<div class="hm"><img src="https://images.unsplash.com/photo-1717160675158-fdd75b8595cf?auto=format&fit=crop&q=75&w=900" alt="Cilt bakımı uygulaması" fetchpriority="high"></div></header>
+<div class="mq" aria-hidden="true"><div><span>Cilt bakımı</span><i></i><span>Güzellik hizmetleri</span><i></i><span>Randevu ve danışma</span><i></i><span>Nur Beauty</span><i></i><span>Cilt bakımı</span><i></i><span>Güzellik hizmetleri</span><i></i><span>Randevu ve danışma</span><i></i><span>Nur Beauty</span><i></i><span>Cilt bakımı</span><i></i><span>Güzellik hizmetleri</span><i></i><span>Randevu ve danışma</span><i></i><span>Nur Beauty</span><i></i></div></div>
+<section class="xp"><div class="xi"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&q=75&w=1800" alt="Güzellik salonu" loading="lazy"><div class="xt"><h2 data-split>Acelesiz bir bakım</h2></div></div></section>
+<section class="hz" id="hizmet"><h2 class="hzh">Hizmetler</h2><div class="ht"><article class="pn"><div class="pi"><img src="https://images.unsplash.com/photo-1761718209708-9ab9ba1c7252?auto=format&fit=crop&q=75&w=1000" alt="" loading="lazy"></div><div class="pt"><h3>Cilt bakımı</h3><p>Size uygun işlem için önce kısa bir danışma yapılır.</p><a class="mag btn" href="https://wa.me/905056142525?text=Merhaba%2C%20Cilt%20bak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div></article><article class="pn"><div class="pi"><img src="https://images.unsplash.com/photo-1731514967573-09e41afb2394?auto=format&fit=crop&q=75&w=1000" alt="" loading="lazy"></div><div class="pt"><h3>Güzellik hizmetleri</h3><p>Ürün ve yöntem, cildinizin ihtiyacına göre birlikte seçilir.</p><a class="mag btn" href="https://wa.me/905056142525?text=Merhaba%2C%20G%C3%BCzellik%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div></article><article class="pn"><div class="pi"><img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&q=75&w=1000" alt="" loading="lazy"></div><div class="pt"><h3>Randevu ve danışma</h3><p>Fiyat, süre ve uygun saatler için mesaj atmanız yeterli.</p><a class="mag btn" href="https://wa.me/905056142525?text=Merhaba%2C%20Randevu%20ve%20dan%C4%B1%C5%9Fma%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div></article></div></section>
+<section class="st"><h2 class="rev">Randevu üç adımda</h2><ul class="stl"><li><b>Formu doldurun</b><span>Hizmeti ve uygun günü seçin.</span></li><li><b>Saatinizi onaylayın</b><span>WhatsApp'tan size dönüş yapılır.</span></li><li><b>Merkeze gelin</b><span>23 Nisan Cd. No:33 İç Kapı No:1, Pendik</span></li></ul></section>
+<section class="rt"><div><strong data-count="4.7">4,7</strong>Google puanı</div><div><strong data-count="90">90</strong>Google yorumu</div></section>
+<section class="bk" id="randevu"><h2 class="rev">Randevunuzu planlayalım</h2>
+<form class="fm" id="f" data-wa="https://wa.me/905056142525"><label>Adınız<input name="ad" required autocomplete="name"></label><label>Hizmet<select name="hz"><option>Cilt bakımı</option><option>Güzellik hizmetleri</option><option>Randevu ve danışma</option><option>Diğer</option></select></label><label>Tercih ettiğiniz gün<input name="gn" placeholder="Örn. cumartesi öğleden sonra"></label><button class="mag" type="submit">WhatsApp'ta gönder</button></form></section>
+<section class="fq"><h2>Sık sorulanlar</h2>
 <details><summary>Randevu almak zorunlu mu?</summary><p>Yoğunluk için önceden randevu önerilir. Formu doldurmanız ya da WhatsApp'tan yazmanız yeterli.</p></details>
 <details><summary>Fiyatları nereden öğrenebilirim?</summary><p>Hizmete göre değiştiği için mesaj atarak güncel bilgi alabilirsiniz.</p></details>
-<details><summary>İlk gelişte ne yapılır?</summary><p>Kısa bir danışma ile ihtiyacınız belirlenir, ardından size uygun işlem planlanır.</p></details>
-<details><summary>Merkez nerede?</summary><p>23 Nisan Cd. No:33 İç Kapı No:1, Pendik</p></details></div>
-<div class="ct rv" id="iletisim"><div class="t"><h3>Adres</h3><p>23 Nisan Cd. No:33 İç Kapı No:1, Pendik</p><a href="https://www.google.com/maps/search/Nur+Beauty+Güzellik+Merkezi+Pendik">Haritada aç</a></div><div class="t"><h3>WhatsApp</h3><p>Sorularınız için yazın.</p><a href="https://wa.me/905056142525">Mesaj gönder</a></div></div>
-<div class="cta rv"><h2>Randevunuzu bugün planlayın</h2><a class="btn" href="#randevu">Randevu al</a></div></div>
-<footer>Örnek taslak sayfa. Bilgiler Google'daki işletme kaydından alınmıştır.</footer>
-<a class="wa" href="https://wa.me/905056142525">WhatsApp</a>
-<script>function go(e){e.preventDefault();var t="Merhaba, "+document.getElementById('hz').value+" için randevu almak istiyorum. Adım: "+document.getElementById('ad').value+". Tercih: "+document.getElementById('gn').value;location.href="https://wa.me/905056142525?text="+encodeURIComponent(t);return false}</script></body></html>
+<details><summary>İlk gelişte ne yapılır?</summary><p>Kısa bir danışma ile ihtiyacınız belirlenir, ardından size uygun işlem planlanır.</p></details></section>
+<footer><div class="big">Nur Beauty</div><p>23 Nisan Cd. No:33 İç Kapı No:1, Pendik · <a href="https://www.google.com/maps/search/?api=1&query=Nur%20Beauty%20G%C3%BCzellik%20Merkezi%20Pendik">Haritada aç</a></p><small>Örnek taslak sayfa. Puan ve adres Google'daki işletme kaydından alınmıştır.</small></footer>
+<a class="wab" href="https://wa.me/905056142525">WhatsApp</a>
+<script defer>window.addEventListener('load',function(){
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ok(){document.documentElement.classList.add('ready')}
+document.querySelectorAll('[data-split]').forEach(function(el){var t=el.textContent.trim();el.setAttribute('aria-label',t);el.innerHTML='';t.split(' ').forEach(function(w){var ws=document.createElement('span');ws.className='w';ws.setAttribute('aria-hidden','true');Array.from(w).forEach(function(c){var s=document.createElement('span');s.className='c';s.textContent=c;ws.appendChild(s)});el.appendChild(ws);el.appendChild(document.createTextNode(' '))})});
+var f=document.getElementById('f');
+if(f)f.addEventListener('submit',function(ev){ev.preventDefault();var m='Merhaba, '+f.hz.value+' için randevu almak istiyorum. Adım: '+f.ad.value+'. Tercih: '+f.gn.value;location.href=f.dataset.wa+'?text='+encodeURIComponent(m)});
+if(rm||!window.gsap||!window.ScrollTrigger){ok();return}
+gsap.registerPlugin(ScrollTrigger);ok();
+var tl=gsap.timeline({delay:1.2});
+tl.from('.hero [data-split] .c',{yPercent:115,duration:1,stagger:.025,ease:'power4.out'})
+  .from('.hero .fade',{y:30,opacity:0,duration:.9,stagger:.12,ease:'power3.out'},'-=.6')
+  .from('.hero .hm',(getComputedStyle(document.querySelector('.hero .hm')).clipPath==='none'?{clipPath:'inset(100% 0% 0% 0%)',duration:1.3,ease:'power4.inOut'}:{opacity:0,y:40,duration:1.3,ease:'power4.inOut'}),0.1)
+  .from('.hero .hm img',{scale:1.35,duration:1.8,ease:'power3.out'},'<');
+gsap.utils.toArray('.rev').forEach(function(el){gsap.from(el,{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}})});
+gsap.utils.toArray('.par').forEach(function(el){gsap.to(el,{yPercent:-12,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}})});
+gsap.utils.toArray('[data-count]').forEach(function(el){var v=parseFloat(el.dataset.count),d=(el.dataset.count.split('.')[1]||'').length,o={n:0};gsap.to(o,{n:v,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=o.n.toFixed(d).replace('.',',')}})});
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.mag').forEach(function(b){b.addEventListener('mousemove',function(ev){var r=b.getBoundingClientRect();gsap.to(b,{x:(ev.clientX-r.left-r.width/2)*.3,y:(ev.clientY-r.top-r.height/2)*.4,duration:.4})});b.addEventListener('mouseleave',function(){gsap.to(b,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'})})})}
+if(window.__sector)window.__sector(gsap,ScrollTrigger);
+})();
+
+window.__sector=function(gsap,ST){
+ gsap.to('.xi',{clipPath:'inset(0% 0% round 0px)',ease:'none',scrollTrigger:{trigger:'.xp',start:'top 85%',end:'top top',scrub:true}});
+ gsap.fromTo('.xi img',{yPercent:-8,scale:1.25},{yPercent:0,scale:1,ease:'none',scrollTrigger:{trigger:'.xp',start:'top bottom',end:'bottom bottom',scrub:true}});
+ gsap.from('.xt h2 .c',{yPercent:110,stagger:.02,duration:1,ease:'power4.out',scrollTrigger:{trigger:'.xp',start:'top 30%'}});
+ var mm=gsap.matchMedia();
+ mm.add('(min-width:821px)',function(){
+  var t=document.querySelector('.ht');
+  gsap.to(t,{x:function(){return -(t.scrollWidth-innerWidth)},ease:'none',scrollTrigger:{trigger:'.hz',start:'top top',end:function(){return '+='+(t.scrollWidth-innerWidth)},pin:true,scrub:1,invalidateOnRefresh:true}});
+ });
+ gsap.utils.toArray('.stl li').forEach(function(li){gsap.from(li,{x:60,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:li,start:'top 90%'}})});
+ gsap.from('footer .big',{xPercent:-8,ease:'none',scrollTrigger:{trigger:'footer',start:'top bottom',end:'bottom bottom',scrub:true}});
+};
+})</script></body></html>
