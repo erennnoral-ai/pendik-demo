@@ -26,10 +26,10 @@ nav{position:fixed;top:36px;left:0;right:0;z-index:40;display:flex;justify-conte
 nav b{font-weight:700;font-size:18px}
 .btn{display:inline-block;background:var(--ink);color:#fff;padding:15px 28px;border-radius:999px;font-weight:700;font-size:15px}
 .btn.l{background:var(--bg);color:var(--ink)}
-.hero{min-height:100dvh;display:grid;grid-template-columns:1.25fr .75fr;gap:3vw;align-items:end;padding:120px clamp(18px,4vw,56px) 56px}
-.hero h1{font-size:clamp(54px,10.5vw,176px);line-height:.92;letter-spacing:-.045em;font-weight:700;margin-bottom:28px}
+.hero{min-height:100dvh;display:grid;grid-template-columns:1.3fr .7fr;gap:3vw;align-items:center;padding:130px clamp(18px,4vw,56px) 40px}
+.hero h1{font-size:clamp(44px,7.6vw,124px);line-height:.95;letter-spacing:-.045em;font-weight:700;margin-bottom:28px}
 .hero p{max-width:40ch;color:var(--mut);font-family:'Outfit',sans-serif;font-size:19px;margin-bottom:28px}
-.hm{overflow:hidden;border-radius:300px 300px 18px 18px;aspect-ratio:3/4;background:#cdd8d4}
+.hm{overflow:hidden;border-radius:300px 300px 18px 18px;height:min(66vh,560px);aspect-ratio:3/4;justify-self:end;background:#cdd8d4}
 .hm img{width:100%;height:100%;object-fit:cover}
 .mq{overflow:hidden;padding:26px 0;border-block:1px solid var(--ln);background:var(--bg)}
 .mq div{display:flex;gap:40px;align-items:center;width:max-content;font-size:clamp(34px,6vw,84px);font-weight:800;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px var(--ink);animation:mq 30s linear infinite}
@@ -39,13 +39,13 @@ nav b{font-weight:700;font-size:18px}
 .xi{position:sticky;top:0;height:100dvh;overflow:hidden;clip-path:inset(14% 26% round 18px)}
 .xi img{width:100%;height:120%;object-fit:cover}
 .xt{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;padding:24px;background:linear-gradient(0deg,rgba(13,27,25,.55),rgba(13,27,25,.1))}
-.xt h2{font-size:clamp(40px,7.5vw,120px);line-height:.95;letter-spacing:-.04em;font-weight:800;max-width:14ch}
+.xt h2{font-size:clamp(30px,5vw,80px);line-height:1;letter-spacing:-.03em;font-weight:800;max-width:16ch}
 .hz{overflow:hidden;background:var(--bg)}
-.hzh{padding:8vh clamp(18px,4vw,56px) 0;font-size:clamp(38px,6vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.ht{display:flex;gap:3vw;padding:5vh clamp(18px,4vw,56px) 10vh;width:max-content}
-.pn{width:min(78vw,980px);display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:end;flex:none}
-.pi{aspect-ratio:4/5;border-radius:18px;overflow:hidden}.pi img{width:100%;height:100%;object-fit:cover}
-.pt h3{font-size:clamp(30px,3.6vw,56px);line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:14px}
+.hzh{padding:14vh clamp(18px,4vw,56px) 0;font-size:clamp(34px,5vw,80px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.ht{display:flex;gap:4vw;padding:4vh clamp(18px,4vw,56px) 6vh;width:max-content}
+.pn{width:min(78vw,940px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;flex:none}
+.pi{height:min(60vh,520px);border-radius:18px;overflow:hidden}.pi img{width:100%;height:100%;object-fit:cover}
+.pt h3{font-size:clamp(28px,3.2vw,48px);line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:14px}
 .pt p{font-family:'Outfit',sans-serif;color:var(--mut);margin-bottom:22px;font-size:18px}
 .st{padding:14vh clamp(18px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:6vw}
 .st h2{font-size:clamp(38px,5.5vw,84px);line-height:1;letter-spacing:-.04em;font-weight:800}
@@ -66,7 +66,7 @@ footer{background:var(--ink);color:#e9f1ee;padding:0 clamp(18px,4vw,56px) 90px;f
 footer b{font-family:'Syne';font-size:26px;display:block;margin:6vh 0 8px}
 footer a{text-decoration:underline;text-underline-offset:4px}footer small{display:block;margin-top:16px;color:#8fa6a2}
 .wab{position:fixed;right:18px;bottom:18px;z-index:40;background:#128c7e;color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;font-family:'Outfit',sans-serif}
-@media(max-width:820px){.hero{grid-template-columns:1fr;align-items:start}.hm{order:-1;aspect-ratio:4/5;max-height:46vh;width:70%}.xi{clip-path:inset(10% 6% round 18px)}.ht{flex-direction:column;width:auto}.pn{width:100%;grid-template-columns:1fr}.st{grid-template-columns:1fr}.xp{height:110vh}}
+@media(max-width:820px){.hero{grid-template-columns:1fr;align-items:start}.hm{order:-1;height:40vh;justify-self:start}.pi{height:44vh}.xi{clip-path:inset(10% 6% round 18px)}.ht{flex-direction:column;width:auto}.pn{width:100%;grid-template-columns:1fr}.st{grid-template-columns:1fr}.xp{height:110vh}}
 </style><script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script></head><body>
 <div class="pre"><span>Evrem &amp; CO</span></div>
 <div class="bn">Bu sayfa Evrem &amp; CO Beauty Center için hazırlanmış örnek bir taslaktır. Fotoğraflar örnek stok görsellerdir.</div>
