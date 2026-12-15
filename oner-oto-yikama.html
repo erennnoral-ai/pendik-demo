@@ -98,7 +98,7 @@ gsap.utils.toArray('.rev').forEach(function(el){gsap.from(el,{y:50,opacity:0,dur
 gsap.utils.toArray('.par').forEach(function(el){gsap.to(el,{yPercent:-12,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}})});
 gsap.utils.toArray('[data-count]').forEach(function(el){var v=parseFloat(el.dataset.count),d=(el.dataset.count.split('.')[1]||'').length,o={n:0};gsap.to(o,{n:v,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=o.n.toFixed(d).replace('.',',')}})});
 if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.mag').forEach(function(b){b.addEventListener('mousemove',function(ev){var r=b.getBoundingClientRect();gsap.to(b,{x:(ev.clientX-r.left-r.width/2)*.3,y:(ev.clientY-r.top-r.height/2)*.4,duration:.4})});b.addEventListener('mouseleave',function(){gsap.to(b,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'})})})}
-if(window.__sector)window.__sector(gsap,ScrollTrigger);
+setTimeout(function(){if(window.__sector)window.__sector(gsap,ScrollTrigger);ScrollTrigger.refresh()},0);
 })();
 
 window.__sector=function(gsap,ST){
