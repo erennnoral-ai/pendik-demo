@@ -1,0 +1,60 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Hedef Oto Yıkama Oto Kuaför | Oto Bakım · Pendik</title><meta name="description" content="Hedef Oto Yıkama Oto Kuaför için örnek web sitesi taslağı.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0b0d10;--s:#14181d;--ink:#eef1f4;--muted:#a3adb8;--acc:#f59e0b;--line:rgb(238 241 244/.14)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.bn{background:var(--acc);color:#1a1100;font-size:13px;text-align:center;padding:8px 14px;font-weight:500}
+header{position:sticky;top:0;z-index:40;background:rgb(11 13 16/.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
+.lg{font-weight:700;letter-spacing:-.02em;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 28px;border-radius:12px;background:var(--acc);color:#1a1100;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(1px) scale(.98)}.btn.s{height:40px;padding:0 18px;font-size:14px}
+.btn.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{position:relative;min-height:78dvh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(11 13 16/.96) 8%,rgb(11 13 16/.55) 55%,rgb(11 13 16/.25))}
+.hero .w{position:relative;z-index:2;padding-bottom:52px;padding-top:80px;width:100%}
+h1{font-size:clamp(40px,8vw,88px);line-height:.96;letter-spacing:-.045em;font-weight:700;max-width:13ch;text-wrap:balance}
+.lead{margin-top:18px;font-size:19px;color:#d6dbe1;max-width:44ch}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.band{border-bottom:1px solid var(--line)}.band .w{display:grid;gap:18px;padding-top:30px;padding-bottom:30px}.band b{display:block;font-size:32px;letter-spacing:-.03em}.band span{color:var(--muted)}
+section.s{padding-top:76px;padding-bottom:76px}h2{font-size:clamp(30px,5vw,52px);letter-spacing:-.04em;line-height:1.03;font-weight:700;max-width:16ch;text-wrap:balance}
+.bento{display:grid;gap:14px;margin-top:36px}.cell{border-radius:18px;padding:26px;min-height:210px;background:var(--s);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.cell h3{font-size:23px;letter-spacing:-.02em}.cell p{margin-top:6px;color:var(--muted)}
+.cell.im{padding:0;min-height:280px}.cell.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cell.a{background:var(--acc);color:#1a1100;border:0}.cell.a p{color:#3a2a00}
+ol{list-style:none;padding:0;margin-top:34px;display:grid;gap:14px}ol li{background:var(--s);border:1px solid var(--line);border-radius:18px;padding:26px}ol h3{font-size:26px;letter-spacing:-.02em}ol p{color:var(--muted);margin-top:6px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:20px 0;font-size:19px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;color:var(--acc);transition:transform .25s}details[open] summary::after{transform:rotate(45deg)}details p{padding-bottom:20px;color:var(--muted);max-width:60ch}
+.cta{background:var(--s);border:1px solid var(--line);border-radius:26px;padding:44px 26px;display:grid;gap:26px}.cta h2{max-width:14ch}.cta ul{list-style:none;padding:0;display:grid;gap:8px;color:#d6dbe1;margin-top:18px}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.fab{position:fixed;right:14px;bottom:14px;z-index:45;box-shadow:0 12px 30px -12px #000}
+@media(min-width:820px){.band .w{grid-template-columns:repeat(3,1fr)}.bento{grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:minmax(230px,auto)}.cell.wide{grid-column:span 2}ol{grid-template-columns:repeat(3,1fr)}.cta{grid-template-columns:1.2fr 1fr;padding:56px;align-items:center}}
+
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.rv{animation:rv both ease-out;animation-timeline:view();animation-range:entry 0% cover 30%}}
+@keyframes rv{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-in{animation:hin .9s cubic-bezier(.16,1,.3,1) both}@keyframes hin{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}}
+</style></head><body>
+<div class="bn">Hedef Oto Yıkama Oto Kuaför için hazırlanmış örnek taslaktır. Fotoğraflar örnek stok görseldir, kendi çalışmalarınızla değişir.</div>
+<header><div class="w"><a class="lg" href="#top">Hedef Oto Yıkama Oto Kuaför</a><a class="btn s" href="https://wa.me/905343043198?text=Merhaba%20Hedef%20Oto%20Y%C4%B1kama%20Oto%20Kuaf%C3%B6r%2C%20ara%C3%A7%20bak%C4%B1m%C4%B1/y%C4%B1kama%20i%C3%A7in%20bilgi%20ve%20randevu%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp</a></div></header>
+<main id="top"><section class="hero"><img src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=1800" alt="" fetchpriority="high" width="1800" height="1100"><div class="w hero-in"><h1>Aracınız ilk günkü gibi parlasın.</h1>
+<p class="lead">Yıkama, iç temizlik ve detaylı bakım için randevunuzu WhatsApp'tan alın.</p>
+<div class="row"><a class="btn" href="https://wa.me/905343043198?text=Merhaba%20Hedef%20Oto%20Y%C4%B1kama%20Oto%20Kuaf%C3%B6r%2C%20ara%C3%A7%20bak%C4%B1m%C4%B1/y%C4%B1kama%20i%C3%A7in%20bilgi%20ve%20randevu%20almak%20istiyorum." target="_blank" rel="noreferrer">Randevu için yazın</a><a class="btn g" href="#hizmetler">Hizmetleri gör</a></div></div></section>
+<div class="band"><div class="w"><div><b>3,5 / 5</b><span>Google puanı</span></div><div><b>31</b><span>Google değerlendirmesi</span></div><div><b>Pendik</b><span>Zafer Cd. No:3, Pendik</span></div></div></div>
+<section class="s w" id="hizmetler"><h2 class="rv">Dışı, içi, detayı.</h2>
+<div class="bento"><div class="cell im wide rv"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=1200" alt="" loading="lazy" width="1200" height="800"></div>
+<div class="cell rv"><h3>Dış yıkama</h3><p>Köpüklü yıkama ve kurulama.</p></div>
+<div class="cell a rv"><h3>İç temizlik</h3><p>Döşeme, kokpit ve cam içleri.</p></div>
+<div class="cell rv"><h3>Pasta ve cila</h3><p>Boyaya parlaklık kazandıran bakım.</p></div>
+<div class="cell im rv"><img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&q=75&w=900" alt="" loading="lazy" width="900" height="900"></div></div></section>
+<section class="s w"><h2 class="rv">Süreç net.</h2><ol><li class="rv"><h3>Yazın</h3><p>Araç modelini ve ihtiyacınızı WhatsApp'tan iletin.</p></li><li class="rv"><h3>Randevu</h3><p>Size uygun gün ve saati birlikte belirleyelim.</p></li><li class="rv"><h3>Teslim</h3><p>Araç hazır olunca haber verelim.</p></li></ol></section>
+<section class="s w" style="max-width:820px"><h2 class="rv" style="max-width:none">Sık sorulanlar</h2><div style="margin-top:26px">
+<details><summary>Randevu şart mı?</summary><p>Yoğunluğa göre değişir. WhatsApp'tan sorarsanız net saati söyleyelim.</p></details>
+<details><summary>Fiyat nasıl belirleniyor?</summary><p>Araç boyutuna ve seçilen hizmete göre. Model bilgisini yazmanız yeterli.</p></details>
+<details><summary>Ne kadar sürer?</summary><p>Hizmete göre değişir. Randevu sırasında tahmini süreyi paylaşırız.</p></details></div></section>
+<section class="w" id="iletisim" style="padding-bottom:76px"><div class="cta"><div><h2>Randevunuzu ayarlayalım.</h2><ul><li><a href="tel:+905343043198">0534 304 31 98</a></li><li>Zafer Cd. No:3, Pendik</li><li><a href="https://www.google.com/maps/search/?api=1&query=Hedef%20Oto%20Y%C4%B1kama%20Oto%20Kuaf%C3%B6r%20Pendik" target="_blank" rel="noreferrer" style="text-decoration:underline">Haritada aç</a></li></ul></div>
+<div><a class="btn" style="width:100%" href="https://wa.me/905343043198?text=Merhaba%20Hedef%20Oto%20Y%C4%B1kama%20Oto%20Kuaf%C3%B6r%2C%20ara%C3%A7%20bak%C4%B1m%C4%B1/y%C4%B1kama%20i%C3%A7in%20bilgi%20ve%20randevu%20almak%20istiyorum." target="_blank" rel="noreferrer">Randevu için yazın</a></div></div></section></main>
+<footer><div class="w">Hedef Oto Yıkama Oto Kuaför. Örnek taslak. Bilgiler Google Haritalar'dan, fotoğraflar Unsplash'tan örnek olarak alınmıştır.</div></footer>
+<a class="btn fab" href="https://wa.me/905343043198?text=Merhaba%20Hedef%20Oto%20Y%C4%B1kama%20Oto%20Kuaf%C3%B6r%2C%20ara%C3%A7%20bak%C4%B1m%C4%B1/y%C4%B1kama%20i%C3%A7in%20bilgi%20ve%20randevu%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp</a></body></html>
